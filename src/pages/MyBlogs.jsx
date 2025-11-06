@@ -47,7 +47,7 @@ const MyBlogs = () => {
         formData.append("images", file);
       });
 
-      const res = await axios.post(`${backendURL}/blogs`, formData, {
+      await axios.post(`${backendURL}/blogs`, formData, {
         headers: {
           "Content-Type": "multipart/form-data",
         },
